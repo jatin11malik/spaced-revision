@@ -20,6 +20,8 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          accept-sdk-licenses: true
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -34,4 +36,3 @@ jobs:
         with:
           name: SpacedRevision-Debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
